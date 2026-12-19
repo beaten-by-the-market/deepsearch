@@ -1,5 +1,6 @@
 # 스킬 스크립트·research 검증·시나리오 노트북 빌드용
 pandas
+openpyxl>=3.1
 numpy
 requests
 python-dotenv
